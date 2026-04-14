@@ -951,19 +951,19 @@ files = [
 
 [[package]]
 name = "chialisp"
-version = "0.4.1"
-description = "tools for working with chialisp language; compiler, repl, python and wasm bindings"
+version = "0.4.3"
+description = ""
 optional = false
 python-versions = "*"
 groups = ["main"]
 files = [
-    {file = "chialisp-0.4.1-cp39-abi3-macosx_13_0_arm64.whl", hash = "sha256:8f5847359869218053cdc2a326acd43b122e657bfa50de15af3a6b690f791444"},
-    {file = "chialisp-0.4.1-cp39-abi3-macosx_13_0_x86_64.whl", hash = "sha256:c5a94ab4124d2d03416d9692d8e0542f547f8d27c3171811a90de6815db1f2f3"},
-    {file = "chialisp-0.4.1-cp39-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:ffb0e4627d64d160b6a49bdce356d2af16dae5c6eec818eba551aeb39525c830"},
-    {file = "chialisp-0.4.1-cp39-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:eae1724a6dde700b0e9e604d89712ebe62cbc1561099cc73b862037f99a3bc1d"},
-    {file = "chialisp-0.4.1-cp39-abi3-musllinux_1_1_x86_64.whl", hash = "sha256:c750be324fbdc6fa8fb2aee575114bba5f7cea4dbcc856ce14e63c681e0bfaa7"},
-    {file = "chialisp-0.4.1-cp39-abi3-win_amd64.whl", hash = "sha256:c3acc38e52edb0e36193194fd47b3f3c6cde9b84e2575cb20cc130f21f42c4fe"},
-    {file = "chialisp-0.4.1.tar.gz", hash = "sha256:aeeea3ceea0c909424aed8fa34d091a1d04e14ecd49449d1bbf4dad38695e36d"},
+    {file = "chialisp-0.4.3-cp310-abi3-macosx_15_0_arm64.whl", hash = "sha256:01380da50f675fe99c95d3427f6d0d5c4d0fc81d2c2cc4b3daec105f1acd969e"},
+    {file = "chialisp-0.4.3-cp310-abi3-macosx_15_0_x86_64.whl", hash = "sha256:425e16123d6c04daa26ded4746efaa018940be59e6194b3de36449b135097473"},
+    {file = "chialisp-0.4.3-cp310-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:7c3e002a5966ce7fac8c1f2a226d8674923f56f95ebf65ffde14d0ec40f111ef"},
+    {file = "chialisp-0.4.3-cp310-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:0b62e1a01a6e51bede2212b75a0e1c58e15f8b94141eac6e5e21e5f086b7f809"},
+    {file = "chialisp-0.4.3-cp310-abi3-musllinux_1_1_x86_64.whl", hash = "sha256:8b457c5ad6dad36096e2b41a7737f03411873323ab6905823e7389c6554a553f"},
+    {file = "chialisp-0.4.3-cp310-abi3-win_amd64.whl", hash = "sha256:b1b154fc414544ca2113129e0f8825a71c2fa6a99b640820ae68b65478b7f2b7"},
+    {file = "chialisp-0.4.3.tar.gz", hash = "sha256:67269d3ca492896d774216a43dd046156e8047668e8cd5860365bdd61cf12d15"},
 ]
 
 [[package]]
@@ -4022,4 +4022,4 @@ upnp = ["miniupnpc"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.10, <4"
-content-hash = "4a1ab350b6deffe7fee62c88552b1de2a2663205a202a99b4599ecd52b9757fd"
+content-hash = "9930682e72e60d8fe246c6348bbab07151c7e97e1439a276e01c06a553040984"
