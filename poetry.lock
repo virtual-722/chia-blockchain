@@ -957,6 +957,12 @@ optional = false
 python-versions = "*"
 groups = ["main"]
 files = [
+    {file = "chialisp-0.4.1-cp310-abi3-macosx_15_0_arm64.whl", hash = "sha256:acfb22291189af9e8cdcf59c2618327e35f6cbb643f7d96d21b9f6488ae317c4"},
+    {file = "chialisp-0.4.1-cp310-abi3-macosx_15_0_x86_64.whl", hash = "sha256:b59dcca36571a4a06312f6b6955ff172794b27c7936d052dddc56a8a7f657059"},
+    {file = "chialisp-0.4.1-cp310-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:cd3a8ed6cab8e8cad76715c7b880b009a0895757d10b751549c3fbb8ce5b4cfe"},
+    {file = "chialisp-0.4.1-cp310-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:0903d73f21e9a56243f6d1180a34c9385edc5369fe4909282beb567a8ae190bd"},
+    {file = "chialisp-0.4.1-cp310-abi3-musllinux_1_1_x86_64.whl", hash = "sha256:0af3af4635cf1f14967a133180578361c236484010762741f0ee82360241e693"},
+    {file = "chialisp-0.4.1-cp310-abi3-win_amd64.whl", hash = "sha256:f7e2d264c5dd272890f477316b081431c72ca4b1b49dd6d2555f0fc6edddff09"},
     {file = "chialisp-0.4.1-cp39-abi3-macosx_13_0_arm64.whl", hash = "sha256:8f5847359869218053cdc2a326acd43b122e657bfa50de15af3a6b690f791444"},
     {file = "chialisp-0.4.1-cp39-abi3-macosx_13_0_x86_64.whl", hash = "sha256:c5a94ab4124d2d03416d9692d8e0542f547f8d27c3171811a90de6815db1f2f3"},
     {file = "chialisp-0.4.1-cp39-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:ffb0e4627d64d160b6a49bdce356d2af16dae5c6eec818eba551aeb39525c830"},
@@ -1069,14 +1075,14 @@ files = [
 
 [[package]]
 name = "click"
-version = "8.3.1"
+version = "8.3.2"
 description = "Composable command line interface toolkit"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "click-8.3.1-py3-none-any.whl", hash = "sha256:981153a64e25f12d547d3426c367a4857371575ee7ad18df2a6183ab0545b2a6"},
-    {file = "click-8.3.1.tar.gz", hash = "sha256:12ff4785d337a1bb490bb7e9c2b1ee5da3112e94a8622f26a6c77f5d2fc6842a"},
+    {file = "click-8.3.2-py3-none-any.whl", hash = "sha256:1924d2c27c5653561cd2cae4548d1406039cb79b858b747cfea24924bbc1616d"},
+    {file = "click-8.3.2.tar.gz", hash = "sha256:14162b8b3b3550a7d479eafa77dfd3c38d9dc8951f6f69c78913a8f9a7540fd5"},
 ]
 
 [package.dependencies]
@@ -4022,4 +4028,4 @@ upnp = ["miniupnpc"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.10, <4"
-content-hash = "4a1ab350b6deffe7fee62c88552b1de2a2663205a202a99b4599ecd52b9757fd"
+content-hash = "86fdcdfe43f5cdaffc44583abc95082869a2a05705953dc97fc55a4f99de3fbd"
